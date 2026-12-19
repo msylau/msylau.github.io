@@ -1,4 +1,12 @@
 
+- title: "Beyond Accuracy: Diagnosing Flow Matching Posterior Estimation through Endpoint Variability"
+  authors: "Duan Y., Jin W., Lau M.S.Y."
+  year: 2027
+  journal: "International Conference on Learning Representations (ICLR)"
+  link: "https://openreview.net/forum?id=UQOHAJY9PK"
+  type: "conference"
+  tags: ["AI", "flow matching", "Bayesian inference", "generative modeling"]
+  
 - title: "Epidemiological modeling in the age of artificial intelligence"
   authors: "Lau, M.S.Y., Ferrari M.J., Jin W.."
   year: 2026
